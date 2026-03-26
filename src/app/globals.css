@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1a2332;
+  --secondary: #162029;
+  --accent: #00bcd4;
+  --dark: #0f172a;
+  --light: #e2e8f0;
+}
+
+body {
+  background-color: var(--dark);
+  color: var(--light);
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  @apply bg-primary rounded-xl border border-gray-700 p-6;
+}
+
+.btn-primary {
+  @apply bg-accent text-dark font-semibold px-6 py-2 rounded-lg hover:bg-cyan-400 transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-light border border-gray-600 px-6 py-2 rounded-lg hover:bg-gray-700 transition-colors;
+}
